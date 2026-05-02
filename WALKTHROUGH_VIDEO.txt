@@ -1,0 +1,18 @@
+Walkthrough Video URL
+=====================
+
+[PLACEHOLDER — paste the video URL here before submitting]
+
+e.g. https://www.loom.com/share/...
+     https://youtu.be/...
+
+The walkthrough should cover:
+  1. Logging in as alice@example.com
+  2. Creating / renaming a document
+  3. Rich-text editing (bold, heading, bullet list)
+  4. Uploading a .txt or .md file to create a new document from the dashboard
+  5. Opening a document and importing a file to append its content
+  6. Attaching a file, downloading it, deleting it (single + bulk)
+  7. Sharing the document with bob@example.com (edit permission)
+  8. Logging in as Bob and verifying the shared document appears and is editable
+  9. Revoking Bob's access from Alice's account
